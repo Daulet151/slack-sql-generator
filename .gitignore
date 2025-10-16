@@ -1,0 +1,16 @@
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env 
+venv/  # или ваш_каталог_окружения/
+
+# Secret files
+*.key
+*.secret
+
+# IDE files (optional)
+.idea/
+.vscode/
